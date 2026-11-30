@@ -1,4 +1,3 @@
-
 <table>
   <tr>
     <td align="center" width="33%">
@@ -18,18 +17,21 @@
   </tr>
 </table>
 
+## Technical Skills
 
-<!--
-**Okhotsk-hr/Okhotsk-hr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,arduino,cpp,python,java,go,kotlin,swift" alt="HTML, CSS, JavaScript, PHP, Arduino, C++, Python, Java, Go, Kotlin, Swift">
+</p>
 
-Here are some ideas to get you started:
+### Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,xcode,git,github" alt="Visual Studio Code, Android Studio, Xcode, Git, GitHub">
+</p>
+
+### Applications
+
+<p>
+  <img src="https://skillicons.dev/icons?i=blender,figma,ai" alt="Blender, Figma, Adobe Illustrator">
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva">
+</p>
