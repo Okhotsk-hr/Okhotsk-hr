@@ -1,8 +1,32 @@
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Most Used Languages</strong><br>
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Okhotsk-hr&layout=compact&langs_count=10" width="100%" alt="Most Used Languages">
+    </td>
+    <td align="center" width="33%">
+      <strong>GitHub Stats</strong><br>
+      <img src="https://github-stats-extended.vercel.app/api?username=Okhotsk-hr&show_icons=true&theme=default" width="100%" alt="GitHub Stats">
+    </td>
+    <td align="center" width="33%">
+      <strong>GitHub Streak Stats</strong><br>
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com?user=Okhotsk-hr" width="100%" alt="GitHub Streak Stats">
+      </a>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <strong>GitHub Streak Stats</strong><br>
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=Okhotsk-hr" width="500" alt="GitHub Streak Stats">
+  <strong>GitHub Activity Graph</strong><br>
+  <a href="https://github.com/Okhotsk-hr">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Okhotsk-hr&theme=github-compact" width="100%" alt="GitHub Activity Graph">
   </a>
+</p>
+
+<p align="center">
+  <strong>3D Contribution Calendar</strong><br>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Calendar">
 </p>
 
 ## Technical Skills
