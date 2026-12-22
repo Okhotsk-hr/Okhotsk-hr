@@ -17,6 +17,10 @@
   </tr>
 </table>
 
+## MBTI
+
+[ENFP-A（運動家）](https://www.16personalities.com/ja/%E7%B5%90%E6%9E%9C/enfp-a/x/sqb9whqpj)
+
 <p align="center">
   <strong>GitHub Activity Graph</strong><br>
   <a href="https://github.com/Okhotsk-hr">
